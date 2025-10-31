@@ -1,0 +1,5 @@
+{
+  "name": "AI Equipment Recognition",
+  "description": "An AI-powered application to recognize equipment on a person in an image, verifying compliance against a required checklist. It uses a multimodal AI model to detect objects and displays an annotated image with a PASS/FAIL status.",
+  "requestFramePermissions": []
+}
